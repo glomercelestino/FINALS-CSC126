@@ -1,0 +1,14 @@
+names:
+- civilian
+- soldier
+nc: 2
+path: /content/civilian_soldier_working
+roboflow:
+  license: CC BY 4.0
+  project: csc-final-project-aerial
+  url: https://universe.roboflow.com/dexxxyyyyy/csc-final-project-aerial/dataset/1
+  version: 1
+  workspace: dexxxyyyyy
+test: test/images
+train: train/images
+val: val/images

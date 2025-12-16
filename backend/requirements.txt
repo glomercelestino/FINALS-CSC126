@@ -1,0 +1,11 @@
+ultralytics
+opencv-python
+flask
+flask-cors
+numpy
+torch
+torchvision
+Pillow
+matplotlib
+seaborn
+scikit-learn

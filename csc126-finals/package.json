@@ -1,0 +1,19 @@
+{
+  "name": "aerial-classification-app",
+  "version": "1.0.0",
+  "description": "Aerial Person Classification System",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "backend-only": "cd ../backend && python server.py",
+    "old-start": "concurrently \"npm run backend-only\" \"electron .\""
+  },
+  "devDependencies": {
+    "concurrently": "^7.6.0",
+    "electron": "^39.2.4"
+  },
+  "dependencies": {
+    "axios": "^1.4.0"
+  }
+}
